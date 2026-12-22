@@ -1,0 +1,36 @@
+/* Arnaud Joakim • Pilot Light 1.0. Include the fonts directory next to this file. */
+@font-face{font-family:"AJ Outfit";font-display:swap;font-weight:400 800;src:url("./fonts/outfit.woff2") format("woff2")}
+@font-face{font-family:"AJ Fredoka";font-display:swap;font-weight:400 700;src:url("./fonts/fredoka.woff2") format("woff2")}
+@font-face{font-family:"AJ DM Sans";font-display:swap;font-weight:400 900;src:url("./fonts/dmsans.woff2") format("woff2")}
+:root{
+  --aj-midnight:#0B1833; --aj-royal:#1645B5; --aj-apricot:#FFC068; --aj-sky:#C5E6FF; --aj-cream:#FFFAF2;
+  --aj-logo:"AJ Outfit",Arial,sans-serif; --aj-display:"AJ Fredoka","Trebuchet MS",sans-serif; --aj-text:"AJ DM Sans",Arial,sans-serif;
+  --aj-paper:var(--aj-cream); --aj-ink:var(--aj-midnight); --aj-link:var(--aj-royal);
+  --aj-action:var(--aj-royal); --aj-on-action:var(--aj-cream); --aj-tint:var(--aj-sky); --aj-panel-radius:20px;
+}
+[data-aj-theme="dark"]{
+  --aj-paper:var(--aj-midnight); --aj-ink:var(--aj-cream); --aj-link:var(--aj-sky);
+  --aj-action:var(--aj-apricot); --aj-on-action:var(--aj-midnight); --aj-tint:var(--aj-royal); color-scheme:dark;
+}
+.aj-app,.aj-app *{box-sizing:border-box}
+.aj-app{margin:0;background:var(--aj-paper);color:var(--aj-ink);font:450 1.0625rem/1.55 var(--aj-text)}
+.aj-app :is(h1,h2,h3){margin:0;font:640 2rem/1.08 var(--aj-display);letter-spacing:-.033em;text-wrap:balance}
+.aj-app h1{font-size:clamp(2.25rem,5vw,4.25rem)}
+.aj-app h3{font-size:1.5rem}
+.aj-app a{color:var(--aj-link);text-underline-offset:3px}
+.aj-app a:hover{text-decoration-thickness:2px}
+.aj-app .aj-sign{display:inline-flex;align-items:center;gap:.42em;white-space:nowrap;color:var(--aj-ink);text-decoration:none;font:735 clamp(1.125rem,2.5vw,1.625rem)/1 var(--aj-logo);letter-spacing:-.05em;word-spacing:.06em;min-height:44px}
+.aj-sign img,.aj-sign svg{display:block;width:1.62em;height:1.62em;flex:none}
+.aj-app .aj-button{display:inline-flex;align-items:center;justify-content:center;border:2px solid transparent;border-radius:999px;background:var(--aj-action);color:var(--aj-on-action);padding:10px 22px;min-height:48px;cursor:pointer;font:700 1rem/1.4 var(--aj-text);text-decoration:none}
+.aj-app .aj-button:hover{background:var(--aj-ink);color:var(--aj-paper)}
+.aj-app .aj-button:active{box-shadow:inset 0 0 0 3px var(--aj-on-action)}
+.aj-app .aj-button:disabled{cursor:not-allowed;background:var(--aj-paper);border:2px dashed var(--aj-ink);color:var(--aj-ink)}
+.aj-app :focus-visible{outline:3px solid var(--aj-link);outline-offset:4px;box-shadow:0 0 0 4px var(--aj-paper)}
+.aj-app label{display:block;font-size:1rem;font-weight:700}
+.aj-app :is(input:not([type=checkbox],[type=radio],[type=range],[type=hidden]),select,textarea){width:100%;min-height:48px;background:var(--aj-paper);color:var(--aj-ink);font:500 1.0625rem var(--aj-text);padding:10px 14px;border:1.5px solid currentColor;border-radius:12px}
+.aj-app [aria-invalid=true]{outline:2px dashed var(--aj-ink);outline-offset:1px}
+.aj-app [aria-invalid=true]:focus-visible{outline:3px solid var(--aj-link);outline-offset:4px}
+.aj-app .aj-result{background:var(--aj-tint);color:var(--aj-ink);font-variant-numeric:tabular-nums;border-radius:var(--aj-panel-radius);padding:clamp(20px,4vw,36px)}
+.aj-app .aj-accent{background:var(--aj-apricot);color:var(--aj-midnight);padding:0 .18em;border-radius:.2em}
+.aj-app .aj-frame{width:min(1120px,calc(100% - 2 * clamp(20px,6vw,80px)));margin-inline:auto}
+@media(prefers-reduced-motion:reduce){.aj-app{scroll-behavior:auto}.aj-app *{transition:none!important;animation:none!important}}

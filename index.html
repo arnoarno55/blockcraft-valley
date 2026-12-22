@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fffaf2">
+<meta name="robots" content="noindex,nofollow">
+<title>BlockCraft Valley | Arnaud Joakim</title>
+<meta name="description" content="Build Pip a bridge and explore a peaceful world of blocks.">
+<link rel="icon" href="brand/icons/favicon.svg">
+<link rel="apple-touch-icon" href="brand/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="brand/brand.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="aj-app">
+<main id="game">
+<header>
+<a class="aj-sign" aria-label="Arnaud Joakim" href="https://arnaudjoakim.com/" target="_blank" rel="noopener noreferrer"><img src="brand/pilot-light.svg" alt="" width="42" height="42"><span>Arnaud Joakim</span></a>
+<h1><span>BlockCraft</span> <span>Valley</span><svg viewBox="0 0 50 54" aria-hidden="true" stroke="#12284a" stroke-width="3.5" stroke-linejoin="round"><path d="M4 15 25 5 46 15V39L25 50 4 39Z" fill="#e9a653"/><path d="M25 26 46 15V39L25 50Z" fill="#bc7242"/><path d="M4 15 25 5 46 15V24L25 35 4 24Z" fill="#72c84b"/><path d="M4 15 25 5 46 15 25 26Z" fill="#b2e85e"/><path d="M25 26V49"/></svg></h1>
+<div class="actions"><div id="languages"><button id="lang-en" lang="en" aria-label="English">EN</button><button id="lang-fr" lang="fr" aria-label="Français">FR</button></div>
+<button id="audio"></button><button id="help"></button></div>
+</header>
+<section id="play">
+<canvas id="view" tabindex="0"></canvas>
+<div id="task">
+<div id="portrait"><svg viewBox="0 0 36 38" aria-hidden="true" shape-rendering="crispEdges"><path fill="#283653" d="M6 2H14V5H16V15H20V5H22V2H30V5H32V17H34V33H30V36H6V33H2V17H4V5H6Z"/><path fill="#fffdf3" d="M7 4H13V7H14V18H22V7H23V4H29V17H30V19H32V31H28V34H8V31H4V19H6V17H7Z"/><path fill="#e6e7f0" d="M6 30H30V32H27V34H8V32H6Z"/><path fill="#ffa0a2" d="M9 7H12V16H9ZM24 7H27V16H24ZM6 26H11V29H6ZM25 26H30V29H25ZM16 25H20V27H16Z"/><path fill="#222d43" d="M9 21H13V26H9ZM23 21H27V26H23ZM17 27H19V29H17Z"/><path fill="white" d="M9 21H11V23H9ZM23 21H25V23H23Z"/></svg></div>
+<div id="mission" aria-live="polite"><strong id="goal"></strong><span id="hint"></span></div>
+<div id="count" aria-live="polite"></div>
+</div>
+<div id="worldtools" class="actions"><button id="home" class="chunk"></button><button id="full" class="chunk"></button></div>
+<div id="nametag" aria-hidden="true">Pip</div>
+<div id="spaces"></div><div id="aim" hidden></div>
+<div id="toast" role="status" hidden></div>
+<div id="confetti"></div>
+<div id="stick" hidden><div id="knob"></div></div><button id="jump" class="chunk" hidden></button>
+<div id="dock">
+<div id="quick" aria-hidden="true"></div>
+<div id="belt"><div id="blocks"></div><div id="edit"><button id="erase"></button><button id="undo"></button></div></div>
+<div id="legend"></div>
+</div>
+<div id="load">BlockCraft Valley…</div>
+</section>
+<dialog id="panel" aria-labelledby="dialogTitle">
+<div class="row"><h2 id="dialogTitle"></h2><button id="close"></button></div>
+<div id="instructions"></div>
+<div class="settings"><button id="motion"></button><button id="replay"></button></div>
+<div id="saveStatus"></div>
+<button class="aj-button" id="resume"></button>
+</dialog>
+</main>
+<footer id="footer"></footer>
+<script src="vendor/three.min.js"></script>
+<script src="world.js"></script>
+<script src="friends.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
